@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>모아케어 | 전동이동장치 A/S 매칭</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="모아케어 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 4v24M4 16h24"/><path d="M8 8l16 16M24 8L8 24"/></svg>
+        </span>
+        <span>모아<span>케어</span></span>
+      </a>
+
+      <nav aria-label="주요 메뉴">
+        <button class="nav-item active" data-view="chat">
+          <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H6l-3 2 1-5a8 8 0 1 1 17-5Z"/></svg>
+          A/S 상담
+        </button>
+        <button class="nav-item" data-view="history">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+          신청 내역
+        </button>
+        <button class="nav-item" data-view="admin">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 16v-3m5 3V8m5 8v-5"/></svg>
+          관리자 현황
+          <span class="admin-dot" aria-label="새 알림"></span>
+        </button>
+      </nav>
+
+      <div class="sidebar-card">
+        <span class="shield-icon">✓</span>
+        <strong>안심 A/S 파트너</strong>
+        <p>모든 가맹점은 전문 기술과<br>서비스 품질을 확인했어요.</p>
+      </div>
+      <div class="profile">
+        <div class="avatar">김</div>
+        <div><strong>김영수님</strong><small>서울시 마포구</small></div>
+        <button aria-label="설정">⋮</button>
+      </div>
+    </aside>
+
+    <main>
+      <section id="chat-view" class="view active-view">
+        <header class="topbar">
+          <div>
+            <h1>A/S 상담</h1>
+            <p><span class="online-dot"></span> AI 상담원이 지금 바로 도와드려요</p>
+          </div>
+          <button class="help-button"><span>?</span> 이용 안내</button>
+        </header>
+
+        <div class="chat-layout">
+          <div class="conversation">
+            <div class="date-chip">오늘</div>
+            <article class="message-row ai">
+              <div class="bot-avatar">✦</div>
+              <div>
+                <span class="sender">모아케어 AI</span>
+                <div class="bubble">
+                  <strong>안녕하세요, 김영수님! 👋</strong>
+                  <p>전동이동장치에 어떤 문제가 있으신가요?<br>편하게 말씀해 주시면 가까운 A/S점을 찾아드릴게요.</p>
+                </div>
+                <time>오전 10:24</time>
+              </div>
+            </article>
+
+            <article class="message-row user">
+              <div>
+                <div class="bubble">전동스쿠터가 갑자기 충전이 안 돼요.<br>어제부터 충전기를 꽂아도 불이 안 들어옵니다.</div>
+                <time>오전 10:25</time>
+              </div>
+            </article>
+
+            <article class="message-row ai">
+              <div class="bot-avatar">✦</div>
+              <div>
+                <span class="sender">모아케어 AI</span>
+                <div class="bubble diagnosis">
+                  <div class="diagnosis-title"><span>✓</span><div><small>AI 증상 분석 완료</small><strong>충전기 또는 배터리 연결 문제로 보여요</strong></div></div>
+                  <p>정확한 점검이 필요합니다. 현재 위치를 기준으로<br><b>가장 가까운 전문 A/S점 2곳</b>을 찾았어요.</p>
+                </div>
+              </div>
+            </article>
+
+            <div class="service-cards">
+              <article class="service-card selected" tabindex="0">
+                <div class="card-top"><span class="rank">가장 가까워요</span><span class="distance">1.2km</span></div>
+                <h3>마포 시니어 모빌리티</h3>
+                <div class="rating"><span>★</span> 4.9 <small>리뷰 128개</small></div>
+                <p>서울 마포구 월드컵로 120<br><span>도보 18분 · 차량 5분</span></p>
+                <div class="tags"><span>오늘 방문 가능</span><span>출장 수리</span></div>
+                <button class="select-shop" data-shop="마포 시니어 모빌리티">이곳으로 신청하기 <span>→</span></button>
+              </article>
+              <article class="service-card" tabindex="0">
+                <div class="card-top"><span class="rank secondary">빠른 방문 가능</span><span class="distance">2.8km</span></div>
+                <h3>한강 전동케어센터</h3>
+                <div class="rating"><span>★</span> 4.8 <small>리뷰 94개</small></div>
+                <p>서울 서대문구 연희로 82<br><span>차량 11분</span></p>
+                <div class="tags"><span>내일 오전 가능</span><span>픽업 서비스</span></div>
+                <button class="select-shop outline" data-shop="한강 전동케어센터">이곳으로 신청하기 <span>→</span></button>
+              </article>
+            </div>
+            <div id="confirmation" class="confirmation" aria-live="polite"></div>
+          </div>
+
+          <form id="chat-form" class="composer">
+            <div class="quick-replies">
+              <button type="button">🔋 배터리 문제</button><button type="button">🛞 바퀴 문제</button><button type="button">⚙️ 작동이 안 돼요</button>
+            </div>
+            <div class="input-wrap">
+              <button type="button" class="attach" aria-label="사진 첨부">＋</button>
+              <input id="message-input" type="text" placeholder="증상을 말씀해 주세요" aria-label="상담 메시지">
+              <button type="submit" class="send" aria-label="메시지 보내기">➤</button>
+            </div>
+            <small>개인정보 보호를 위해 주민등록번호 등 민감정보는 입력하지 마세요.</small>
+          </form>
+        </div>
+      </section>
+
+      <section id="history-view" class="view history-view">
+        <header class="topbar">
+          <div><h1>신청 내역</h1><p>접수한 A/S의 진행 상황을 확인하세요</p></div>
+        </header>
+        <div class="dashboard">
+          <h2>최근 신청</h2>
+          <div class="history-card">
+            <div class="history-icon">🔋</div>
+            <div class="history-info">
+              <span class="status">매칭 확정</span>
+              <h3>충전기 또는 배터리 연결 점검</h3>
+              <p>마포 시니어 모빌리티 · 서울 마포구 월드컵로 120</p>
+            </div>
+            <div class="history-date"><strong>오늘 오후</strong><small>방문 요청</small></div>
+          </div>
+          <div class="history-card">
+            <div class="history-icon">🛞</div>
+            <div class="history-info">
+              <span class="status complete">수리 완료</span>
+              <h3>뒷바퀴 타이어 교체</h3>
+              <p>한강 전동케어센터 · 출장 수리</p>
+            </div>
+            <div class="history-date"><strong>2026. 07. 21</strong><small>수리 완료</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="admin-view" class="view admin-view">
+        <header class="topbar"><div><h1>관리자 현황</h1><p><span class="online-dot"></span> 실시간 A/S 매칭 현황</p></div><button class="help-button">내보내기</button></header>
+        <div class="dashboard">
+          <div class="stat-grid"><div><span>오늘 접수</span><strong>24</strong><small>어제보다 12% ↑</small></div><div><span>AI 상담 중</span><strong>7</strong><small>평균 3분 24초</small></div><div><span>매칭 확정</span><strong id="match-count">16</strong><small>매칭률 91%</small></div></div>
+          <h2>실시간 매칭 알림</h2>
+          <div id="admin-alert" class="admin-alert"><span>✓</span><div><strong>김영수 고객 · 마포 시니어 모빌리티</strong><p>충전 불량 점검 · 오늘 오후 방문 요청</p></div><time>방금 전</time></div>
+          <div class="table-card"><table><thead><tr><th>고객</th><th>증상</th><th>매칭 가맹점</th><th>일정</th><th>상태</th></tr></thead><tbody><tr><td>박정희</td><td>타이어 공기압</td><td>한강 전동케어센터</td><td>오늘 14:00</td><td><span class="status">확정</span></td></tr><tr><td>이수철</td><td>전원 작동 불가</td><td>마포 시니어 모빌리티</td><td>내일 10:00</td><td><span class="status waiting">상담 중</span></td></tr></tbody></table></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
